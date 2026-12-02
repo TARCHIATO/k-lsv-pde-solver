@@ -1,0 +1,31 @@
+{
+  "name": "klsv-avx2-host-guard",
+  "repo": "k-lsv-pde-solver",
+  "flags": [
+    "-DKLSV_ENABLE_AVX2=ON"
+  ],
+  "targets": null,
+  "regex": null,
+  "repeat": null,
+  "post": null,
+  "build_type": "Debug",
+  "expected_config_failure": true,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/k-lsv-pde-solver",
+        "-B",
+        "/local/local_host/admission/k-lsv-pde-solver/build-klsv-avx2-host-guard",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKLSV_ENABLE_AVX2=ON"
+      ],
+      "exit_code": 1,
+      "seconds": 2.6373071669999604
+    }
+  ],
+  "status": "host-guard-verified"
+}

@@ -1,0 +1,31 @@
+Scenario 1 - zero LOB density
+  price: 9.41265687
+  delta: 0.59870599
+  gamma: 0.01933246
+  PDE kernel: 105.19408400 ms
+  upwind switches: 1980942
+  time-loop aligned allocations: 0
+  most negative grid value: 0.00000000
+
+Black-Scholes oracle
+  price: 9.41340338
+  delta: 0.59870633
+  gamma: 0.01933341
+  relative price error: 0.00007930
+
+Scenario 2 - Gaussian LOB density
+  price: 6.95467899
+  delta: 0.67051894
+  gamma: 0.02833534
+  PDE kernel: 93.16337500 ms
+  upwind switches: 122910
+  time-loop aligned allocations: 0
+  most negative grid value: -0.00001899
+
+K-LSV implied-volatility deformation
+  strike    no-LOB IV    Gaussian IV    shift (bp)
+  80.00000000    0.22693646     0.17816776    -487.68703942
+  90.00000000    0.21074359     0.15490321    -558.40375880
+  100.00000000    0.19556421     0.13616768    -593.96536579
+  110.00000000    0.18164494     0.12385896    -577.85977720
+  120.00000000    0.16949393     0.11817693    -513.17000640

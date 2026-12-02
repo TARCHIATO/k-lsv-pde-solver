@@ -1,0 +1,53 @@
+{
+  "name": "klsv-san",
+  "repo": "k-lsv-pde-solver",
+  "flags": [
+    "-DKLSV_ENABLE_SANITIZERS=ON"
+  ],
+  "targets": null,
+  "regex": null,
+  "repeat": null,
+  "post": null,
+  "build_type": "Debug",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/k-lsv-pde-solver",
+        "-B",
+        "/local/local_host/admission/k-lsv-pde-solver/build-klsv-san",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKLSV_ENABLE_SANITIZERS=ON"
+      ],
+      "exit_code": 0,
+      "seconds": 1.5813210829999917
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/k-lsv-pde-solver/build-klsv-san",
+        "--parallel",
+        "2"
+      ],
+      "exit_code": 0,
+      "seconds": 6.079865749999996
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/k-lsv-pde-solver/build-klsv-san --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/klsv-san.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 14.355966207999998
+    }
+  ],
+  "status": "passed"
+}

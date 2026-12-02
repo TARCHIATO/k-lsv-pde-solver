@@ -1,0 +1,699 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Darwin-clang++"
+	tests="43"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="wifi-student24-nat-inside-354.sri.ucl.ac.be"
+	time="14"
+	timestamp="2026-12-01T10:08:14"
+	>
+	<testcase name="AlignedAllocator.AlignsDynamicStorageToCacheLine" classname="AlignedAllocator.AlignsDynamicStorageToCacheLine" time="0.0463346" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AlignedAllocator.AlignsDynamicStorageToCacheLine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AlignedAllocator
+[ RUN      ] AlignedAllocator.AlignsDynamicStorageToCacheLine
+[       OK ] AlignedAllocator.AlignsDynamicStorageToCacheLine (0 ms)
+[----------] 1 test from AlignedAllocator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="KLSVParams.AcceptsAdrDemonstrationParameters" classname="KLSVParams.AcceptsAdrDemonstrationParameters" time="0.0403252" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = KLSVParams.AcceptsAdrDemonstrationParameters
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KLSVParams
+[ RUN      ] KLSVParams.AcceptsAdrDemonstrationParameters
+[       OK ] KLSVParams.AcceptsAdrDemonstrationParameters (0 ms)
+[----------] 1 test from KLSVParams (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="KLSVParams.RejectsInvalidCorrelation" classname="KLSVParams.RejectsInvalidCorrelation" time="0.0403658" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = KLSVParams.RejectsInvalidCorrelation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KLSVParams
+[ RUN      ] KLSVParams.RejectsInvalidCorrelation
+[       OK ] KLSVParams.RejectsInvalidCorrelation (0 ms)
+[----------] 1 test from KLSVParams (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="KLSVParams.RejectsDomainThatDoesNotContainSpot" classname="KLSVParams.RejectsDomainThatDoesNotContainSpot" time="0.041288" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = KLSVParams.RejectsDomainThatDoesNotContainSpot
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KLSVParams
+[ RUN      ] KLSVParams.RejectsDomainThatDoesNotContainSpot
+[       OK ] KLSVParams.RejectsDomainThatDoesNotContainSpot (0 ms)
+[----------] 1 test from KLSVParams (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="KLSVParams.RejectsNonFiniteOptionalDomain" classname="KLSVParams.RejectsNonFiniteOptionalDomain" time="0.0414983" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = KLSVParams.RejectsNonFiniteOptionalDomain
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KLSVParams
+[ RUN      ] KLSVParams.RejectsNonFiniteOptionalDomain
+[       OK ] KLSVParams.RejectsNonFiniteOptionalDomain (0 ms)
+[----------] 1 test from KLSVParams (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="KLSVParams.RejectsTooSmallGrid" classname="KLSVParams.RejectsTooSmallGrid" time="0.0445875" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = KLSVParams.RejectsTooSmallGrid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KLSVParams
+[ RUN      ] KLSVParams.RejectsTooSmallGrid
+[       OK ] KLSVParams.RejectsTooSmallGrid (0 ms)
+[----------] 1 test from KLSVParams (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="KLSVParams.RejectsOverflowingGridArea" classname="KLSVParams.RejectsOverflowingGridArea" time="0.0403793" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = KLSVParams.RejectsOverflowingGridArea
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KLSVParams
+[ RUN      ] KLSVParams.RejectsOverflowingGridArea
+[       OK ] KLSVParams.RejectsOverflowingGridArea (0 ms)
+[----------] 1 test from KLSVParams (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="KLSVParams.RejectsOverflowingTimeLayerCount" classname="KLSVParams.RejectsOverflowingTimeLayerCount" time="0.0421653" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = KLSVParams.RejectsOverflowingTimeLayerCount
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KLSVParams
+[ RUN      ] KLSVParams.RejectsOverflowingTimeLayerCount
+[       OK ] KLSVParams.RejectsOverflowingTimeLayerCount (0 ms)
+[----------] 1 test from KLSVParams (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.CallPriceDecreasesWithStrike" classname="FinancialProperties.CallPriceDecreasesWithStrike" time="0.540917" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.CallPriceDecreasesWithStrike
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.CallPriceDecreasesWithStrike
+[       OK ] FinancialProperties.CallPriceDecreasesWithStrike (492 ms)
+[----------] 1 test from FinancialProperties (492 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (492 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.PriceAndGreeksRespectCallBounds" classname="FinancialProperties.PriceAndGreeksRespectCallBounds" time="3.17436" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.PriceAndGreeksRespectCallBounds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.PriceAndGreeksRespectCallBounds
+[       OK ] FinancialProperties.PriceAndGreeksRespectCallBounds (3128 ms)
+[----------] 1 test from FinancialProperties (3129 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3129 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.FinalGridSatisfiesBoundaryContracts" classname="FinancialProperties.FinalGridSatisfiesBoundaryContracts" time="0.212125" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.FinalGridSatisfiesBoundaryContracts
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.FinalGridSatisfiesBoundaryContracts
+[       OK ] FinancialProperties.FinalGridSatisfiesBoundaryContracts (157 ms)
+[----------] 1 test from FinancialProperties (158 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (158 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.RefinementImprovesBlackScholesPrice" classname="FinancialProperties.RefinementImprovesBlackScholesPrice" time="1.3641" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.RefinementImprovesBlackScholesPrice
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.RefinementImprovesBlackScholesPrice
+[       OK ] FinancialProperties.RefinementImprovesBlackScholesPrice (1317 ms)
+[----------] 1 test from FinancialProperties (1317 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1317 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.ImpliedVolatilityInvertsBlackScholesPrice" classname="FinancialProperties.ImpliedVolatilityInvertsBlackScholesPrice" time="0.0413066" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.ImpliedVolatilityInvertsBlackScholesPrice
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.ImpliedVolatilityInvertsBlackScholesPrice
+[       OK ] FinancialProperties.ImpliedVolatilityInvertsBlackScholesPrice (0 ms)
+[----------] 1 test from FinancialProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.BlackScholesHandlesDeterministicAndExpiryLimits" classname="FinancialProperties.BlackScholesHandlesDeterministicAndExpiryLimits" time="0.0453101" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.BlackScholesHandlesDeterministicAndExpiryLimits
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.BlackScholesHandlesDeterministicAndExpiryLimits
+[       OK ] FinancialProperties.BlackScholesHandlesDeterministicAndExpiryLimits (0 ms)
+[----------] 1 test from FinancialProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.BlackScholesRejectsInvalidDomain" classname="FinancialProperties.BlackScholesRejectsInvalidDomain" time="0.0421157" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.BlackScholesRejectsInvalidDomain
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.BlackScholesRejectsInvalidDomain
+[       OK ] FinancialProperties.BlackScholesRejectsInvalidDomain (0 ms)
+[----------] 1 test from FinancialProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FinancialProperties.ImpliedVolatilityHandlesArbitrageBounds" classname="FinancialProperties.ImpliedVolatilityHandlesArbitrageBounds" time="0.0435784" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = FinancialProperties.ImpliedVolatilityHandlesArbitrageBounds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FinancialProperties
+[ RUN      ] FinancialProperties.ImpliedVolatilityHandlesArbitrageBounds
+[       OK ] FinancialProperties.ImpliedVolatilityHandlesArbitrageBounds (0 ms)
+[----------] 1 test from FinancialProperties (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AxisGrid.AnchorsEvenSizedSpotGridExactly" classname="AxisGrid.AnchorsEvenSizedSpotGridExactly" time="0.0444092" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AxisGrid.AnchorsEvenSizedSpotGridExactly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AxisGrid
+[ RUN      ] AxisGrid.AnchorsEvenSizedSpotGridExactly
+[       OK ] AxisGrid.AnchorsEvenSizedSpotGridExactly (0 ms)
+[----------] 1 test from AxisGrid (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AxisGrid.AnchorsVarianceExactly" classname="AxisGrid.AnchorsVarianceExactly" time="0.043195" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AxisGrid.AnchorsVarianceExactly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AxisGrid
+[ RUN      ] AxisGrid.AnchorsVarianceExactly
+[       OK ] AxisGrid.AnchorsVarianceExactly (0 ms)
+[----------] 1 test from AxisGrid (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AxisGrid.SupportsZeroBoundaryAnchor" classname="AxisGrid.SupportsZeroBoundaryAnchor" time="0.0434085" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AxisGrid.SupportsZeroBoundaryAnchor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AxisGrid
+[ RUN      ] AxisGrid.SupportsZeroBoundaryAnchor
+[       OK ] AxisGrid.SupportsZeroBoundaryAnchor (0 ms)
+[----------] 1 test from AxisGrid (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AxisGrid.NonUniformWeightsDifferentiateQuadratic" classname="AxisGrid.NonUniformWeightsDifferentiateQuadratic" time="0.0440101" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AxisGrid.NonUniformWeightsDifferentiateQuadratic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AxisGrid
+[ RUN      ] AxisGrid.NonUniformWeightsDifferentiateQuadratic
+[       OK ] AxisGrid.NonUniformWeightsDifferentiateQuadratic (0 ms)
+[----------] 1 test from AxisGrid (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AxisGrid.RejectsDegenerateDomain" classname="AxisGrid.RejectsDegenerateDomain" time="0.046038" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AxisGrid.RejectsDegenerateDomain
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AxisGrid
+[ RUN      ] AxisGrid.RejectsDegenerateDomain
+[       OK ] AxisGrid.RejectsDegenerateDomain (0 ms)
+[----------] 1 test from AxisGrid (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="Grid2D.UsesDocumentedRowMajorLayout" classname="Grid2D.UsesDocumentedRowMajorLayout" time="0.044548" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Grid2D.UsesDocumentedRowMajorLayout
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Grid2D
+[ RUN      ] Grid2D.UsesDocumentedRowMajorLayout
+[       OK ] Grid2D.UsesDocumentedRowMajorLayout (0 ms)
+[----------] 1 test from Grid2D (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="Grid2D.RejectsOverflowingStorageBeforeAllocation" classname="Grid2D.RejectsOverflowingStorageBeforeAllocation" time="0.0780421" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Grid2D.RejectsOverflowingStorageBeforeAllocation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Grid2D
+[ RUN      ] Grid2D.RejectsOverflowingStorageBeforeAllocation
+[       OK ] Grid2D.RejectsOverflowingStorageBeforeAllocation (0 ms)
+[----------] 1 test from Grid2D (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="TabulatedLiquiditySurface.InterpolatesBilinearFunction" classname="TabulatedLiquiditySurface.InterpolatesBilinearFunction" time="0.0552391" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TabulatedLiquiditySurface.InterpolatesBilinearFunction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TabulatedLiquiditySurface
+[ RUN      ] TabulatedLiquiditySurface.InterpolatesBilinearFunction
+[       OK ] TabulatedLiquiditySurface.InterpolatesBilinearFunction (0 ms)
+[----------] 1 test from TabulatedLiquiditySurface (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="TabulatedLiquiditySurface.ClampsCoordinatesAndSanitizesNonFiniteInput" classname="TabulatedLiquiditySurface.ClampsCoordinatesAndSanitizesNonFiniteInput" time="0.0424048" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TabulatedLiquiditySurface.ClampsCoordinatesAndSanitizesNonFiniteInput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TabulatedLiquiditySurface
+[ RUN      ] TabulatedLiquiditySurface.ClampsCoordinatesAndSanitizesNonFiniteInput
+[       OK ] TabulatedLiquiditySurface.ClampsCoordinatesAndSanitizesNonFiniteInput (0 ms)
+[----------] 1 test from TabulatedLiquiditySurface (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="TabulatedLiquiditySurface.RejectsInvalidShapeAndAxes" classname="TabulatedLiquiditySurface.RejectsInvalidShapeAndAxes" time="0.0460638" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TabulatedLiquiditySurface.RejectsInvalidShapeAndAxes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TabulatedLiquiditySurface
+[ RUN      ] TabulatedLiquiditySurface.RejectsInvalidShapeAndAxes
+[       OK ] TabulatedLiquiditySurface.RejectsInvalidShapeAndAxes (0 ms)
+[----------] 1 test from TabulatedLiquiditySurface (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AnalyticLiquiditySurface.ZeroBaselineIsExactlyZero" classname="AnalyticLiquiditySurface.ZeroBaselineIsExactlyZero" time="0.0427903" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AnalyticLiquiditySurface.ZeroBaselineIsExactlyZero
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AnalyticLiquiditySurface
+[ RUN      ] AnalyticLiquiditySurface.ZeroBaselineIsExactlyZero
+[       OK ] AnalyticLiquiditySurface.ZeroBaselineIsExactlyZero (0 ms)
+[----------] 1 test from AnalyticLiquiditySurface (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AnalyticLiquiditySurface.RejectsNonFiniteDomain" classname="AnalyticLiquiditySurface.RejectsNonFiniteDomain" time="0.0472752" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AnalyticLiquiditySurface.RejectsNonFiniteDomain
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AnalyticLiquiditySurface
+[ RUN      ] AnalyticLiquiditySurface.RejectsNonFiniteDomain
+[       OK ] AnalyticLiquiditySurface.RejectsNonFiniteDomain (0 ms)
+[----------] 1 test from AnalyticLiquiditySurface (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="LocalVolatilityTable.ZeroDensityRecoversUnitMultiplier" classname="LocalVolatilityTable.ZeroDensityRecoversUnitMultiplier" time="0.0435907" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = LocalVolatilityTable.ZeroDensityRecoversUnitMultiplier
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LocalVolatilityTable
+[ RUN      ] LocalVolatilityTable.ZeroDensityRecoversUnitMultiplier
+[       OK ] LocalVolatilityTable.ZeroDensityRecoversUnitMultiplier (1 ms)
+[----------] 1 test from LocalVolatilityTable (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="LocalVolatilityTable.IntegratesConstantDensityAtInteriorNode" classname="LocalVolatilityTable.IntegratesConstantDensityAtInteriorNode" time="0.0514302" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = LocalVolatilityTable.IntegratesConstantDensityAtInteriorNode
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LocalVolatilityTable
+[ RUN      ] LocalVolatilityTable.IntegratesConstantDensityAtInteriorNode
+[       OK ] LocalVolatilityTable.IntegratesConstantDensityAtInteriorNode (0 ms)
+[----------] 1 test from LocalVolatilityTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="LocalVolatilityTable.AppliesConfiguredClamp" classname="LocalVolatilityTable.AppliesConfiguredClamp" time="0.0437234" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = LocalVolatilityTable.AppliesConfiguredClamp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LocalVolatilityTable
+[ RUN      ] LocalVolatilityTable.AppliesConfiguredClamp
+[       OK ] LocalVolatilityTable.AppliesConfiguredClamp (0 ms)
+[----------] 1 test from LocalVolatilityTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ScenarioMatrix.OffStrikeSpotInterpolationRecoversBlackScholes" classname="ScenarioMatrix.OffStrikeSpotInterpolationRecoversBlackScholes" time="2.50362" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioMatrix.OffStrikeSpotInterpolationRecoversBlackScholes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioMatrix
+[ RUN      ] ScenarioMatrix.OffStrikeSpotInterpolationRecoversBlackScholes
+[       OK ] ScenarioMatrix.OffStrikeSpotInterpolationRecoversBlackScholes (2458 ms)
+[----------] 1 test from ScenarioMatrix (2458 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2458 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ScenarioMatrix.RepresentativeKlsvRegimesRemainFinite" classname="ScenarioMatrix.RepresentativeKlsvRegimesRemainFinite" time="0.753796" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioMatrix.RepresentativeKlsvRegimesRemainFinite
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioMatrix
+[ RUN      ] ScenarioMatrix.RepresentativeKlsvRegimesRemainFinite
+[       OK ] ScenarioMatrix.RepresentativeKlsvRegimesRemainFinite (701 ms)
+[----------] 1 test from ScenarioMatrix (701 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (701 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ScenarioMatrix.PrepareCanReplaceTheLiquiditySurface" classname="ScenarioMatrix.PrepareCanReplaceTheLiquiditySurface" time="0.52553" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioMatrix.PrepareCanReplaceTheLiquiditySurface
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioMatrix
+[ RUN      ] ScenarioMatrix.PrepareCanReplaceTheLiquiditySurface
+[       OK ] ScenarioMatrix.PrepareCanReplaceTheLiquiditySurface (479 ms)
+[----------] 1 test from ScenarioMatrix (479 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (479 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ScenarioMatrix.TabulatedLiquiditySurfaceDrivesThePde" classname="ScenarioMatrix.TabulatedLiquiditySurfaceDrivesThePde" time="0.233312" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioMatrix.TabulatedLiquiditySurfaceDrivesThePde
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioMatrix
+[ RUN      ] ScenarioMatrix.TabulatedLiquiditySurfaceDrivesThePde
+[       OK ] ScenarioMatrix.TabulatedLiquiditySurfaceDrivesThePde (190 ms)
+[----------] 1 test from ScenarioMatrix (190 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (190 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ScenarioMatrix.ZeroInitialVarianceUsesTheDegenerateBoundary" classname="ScenarioMatrix.ZeroInitialVarianceUsesTheDegenerateBoundary" time="0.203509" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ScenarioMatrix.ZeroInitialVarianceUsesTheDegenerateBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenarioMatrix
+[ RUN      ] ScenarioMatrix.ZeroInitialVarianceUsesTheDegenerateBoundary
+[       OK ] ScenarioMatrix.ZeroInitialVarianceUsesTheDegenerateBoundary (161 ms)
+[----------] 1 test from ScenarioMatrix (161 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (161 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CraigSneydSolver.RequiresPreparation" classname="CraigSneydSolver.RequiresPreparation" time="0.0417364" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = CraigSneydSolver.RequiresPreparation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CraigSneydSolver
+[ RUN      ] CraigSneydSolver.RequiresPreparation
+[       OK ] CraigSneydSolver.RequiresPreparation (1 ms)
+[----------] 1 test from CraigSneydSolver (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CraigSneydSolver.RunsRannacherThenCraigSneyd" classname="CraigSneydSolver.RunsRannacherThenCraigSneyd" time="0.100812" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = CraigSneydSolver.RunsRannacherThenCraigSneyd
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CraigSneydSolver
+[ RUN      ] CraigSneydSolver.RunsRannacherThenCraigSneyd
+[       OK ] CraigSneydSolver.RunsRannacherThenCraigSneyd (59 ms)
+[----------] 1 test from CraigSneydSolver (59 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (59 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CraigSneydSolver.RecoversBlackScholesAtAdrResolution" classname="CraigSneydSolver.RecoversBlackScholesAtAdrResolution" time="3.14191" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = CraigSneydSolver.RecoversBlackScholesAtAdrResolution
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CraigSneydSolver
+[ RUN      ] CraigSneydSolver.RecoversBlackScholesAtAdrResolution
+[       OK ] CraigSneydSolver.RecoversBlackScholesAtAdrResolution (3096 ms)
+[----------] 1 test from CraigSneydSolver (3096 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3096 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CraigSneydSolver.RepeatedSolveIsDeterministicAndAllocationFree" classname="CraigSneydSolver.RepeatedSolveIsDeterministicAndAllocationFree" time="0.162098" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = CraigSneydSolver.RepeatedSolveIsDeterministicAndAllocationFree
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CraigSneydSolver
+[ RUN      ] CraigSneydSolver.RepeatedSolveIsDeterministicAndAllocationFree
+[       OK ] CraigSneydSolver.RepeatedSolveIsDeterministicAndAllocationFree (117 ms)
+[----------] 1 test from CraigSneydSolver (117 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (117 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ThomasSolver.RecoversManufacturedSolution" classname="ThomasSolver.RecoversManufacturedSolution" time="0.0416648" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ThomasSolver.RecoversManufacturedSolution
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThomasSolver
+[ RUN      ] ThomasSolver.RecoversManufacturedSolution
+[       OK ] ThomasSolver.RecoversManufacturedSolution (0 ms)
+[----------] 1 test from ThomasSolver (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ThomasSolver.RejectsSingularFirstPivot" classname="ThomasSolver.RejectsSingularFirstPivot" time="0.041021" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ThomasSolver.RejectsSingularFirstPivot
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThomasSolver
+[ RUN      ] ThomasSolver.RejectsSingularFirstPivot
+[       OK ] ThomasSolver.RejectsSingularFirstPivot (0 ms)
+[----------] 1 test from ThomasSolver (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ThomasSolver.RejectsMismatchedStorage" classname="ThomasSolver.RejectsMismatchedStorage" time="0.0411183" status="run">
+		<properties/>
+		<system-out>Running main() from /local/local_host/admission/k-lsv-pde-solver/third_party/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ThomasSolver.RejectsMismatchedStorage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThomasSolver
+[ RUN      ] ThomasSolver.RejectsMismatchedStorage
+[       OK ] ThomasSolver.RejectsMismatchedStorage (0 ms)
+[----------] 1 test from ThomasSolver (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>

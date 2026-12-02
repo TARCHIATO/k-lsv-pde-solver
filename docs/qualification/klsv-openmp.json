@@ -1,0 +1,69 @@
+{
+  "name": "klsv-openmp",
+  "repo": "k-lsv-pde-solver",
+  "flags": [
+    "-DKLSV_ENABLE_OPENMP=ON",
+    "-DOpenMP_CXX_FLAGS=-Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include",
+    "-DOpenMP_CXX_LIB_NAMES=omp",
+    "-DOpenMP_omp_LIBRARY=/opt/homebrew/opt/libomp/lib/libomp.dylib"
+  ],
+  "targets": null,
+  "regex": null,
+  "repeat": null,
+  "post": [
+    "klsv_benchmark"
+  ],
+  "build_type": "Release",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/k-lsv-pde-solver",
+        "-B",
+        "/local/local_host/admission/k-lsv-pde-solver/build-klsv-openmp",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKLSV_ENABLE_OPENMP=ON",
+        "-DOpenMP_CXX_FLAGS=-Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include",
+        "-DOpenMP_CXX_LIB_NAMES=omp",
+        "-DOpenMP_omp_LIBRARY=/opt/homebrew/opt/libomp/lib/libomp.dylib"
+      ],
+      "exit_code": 0,
+      "seconds": 2.6960027920000016
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/k-lsv-pde-solver/build-klsv-openmp",
+        "--parallel",
+        "2"
+      ],
+      "exit_code": 0,
+      "seconds": 6.595278708999999
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/k-lsv-pde-solver/build-klsv-openmp --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/klsv-openmp.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.38428704100000743
+    },
+    {
+      "step": "benchmark",
+      "command": [
+        "/local/local_host/admission/k-lsv-pde-solver/build-klsv-openmp/klsv_benchmark"
+      ],
+      "exit_code": 0,
+      "seconds": 0.4973369169999984
+    }
+  ],
+  "status": "passed"
+}
